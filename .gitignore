@@ -4,3 +4,5 @@ datasets
 diffusion_pusht_migrated
 outputs
 so101-tabletop-mujoco
+.env
+scripts/episode_reviews
