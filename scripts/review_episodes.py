@@ -39,7 +39,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "dataset",
         nargs="?",
-        default="datasets/so101-one-red-cube",
+        default="datasets/so101-one-red-cube", #or you can modify
         help="Path to the LeRobot dataset (default: datasets/so101-one-red-cube)",
     )
     parser.add_argument(
