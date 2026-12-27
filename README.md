@@ -4,7 +4,7 @@ This project was created as my hello world project to explore robot learning.
 
 | Front camera | Wrist camera |
 |:---:|:---:|
-| <video src="./media/dataset_samples/episode_front.mp4" autoplay muted loop playsinline controls width="100%"></video> | <video src="./media/dataset_samples/episode_wrist.mp4" autoplay muted loop playsinline controls width="100%"></video> |
+| <img src="./media/dataset_samples/episode_front.gif" alt="Front camera demonstration" width="100%"> | <img src="./media/dataset_samples/episode_wrist.gif" alt="Wrist camera demonstration" width="100%"> |
 
 This repo allows for collection, reviewing, cleaning, and uploading SO-101 tabletop manipulation demonstrations using a MuJoCo simulation environment and LeRobot datasets.
 
@@ -40,8 +40,8 @@ lerobot-act-pp/
 ├── requirements.txt                  # Python environment export
 ├── media/                            # Sample media for demonstration
 │   └── dataset_samples/               # Example front/wrist video pairs
-│       ├── episode_front.mp4
-│       └── episode_wrist.mp4
+│       ├── episode_front.gif
+│       └── episode_wrist.gif
 └── README.md
 ```
 
